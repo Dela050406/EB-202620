@@ -1,7 +1,7 @@
 package com.agroflow.irrigation.platform.eb7800u202424059.shared.interfaces.rest;
 
-import com.agroflow.irrigation.platform.u201621873.shared.application.result.ApplicationError;
-import com.agroflow.irrigation.platform.u201621873.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
+import com.agroflow.irrigation.platform.eb7800u202424059.shared.application.result.ApplicationError;
+import com.agroflow.irrigation.platform.eb7800u202424059.shared.interfaces.rest.transform.ProblemDetailFromApplicationErrorAssembler;
 import org.jspecify.annotations.NullMarked;
 import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.http.HttpStatus;
