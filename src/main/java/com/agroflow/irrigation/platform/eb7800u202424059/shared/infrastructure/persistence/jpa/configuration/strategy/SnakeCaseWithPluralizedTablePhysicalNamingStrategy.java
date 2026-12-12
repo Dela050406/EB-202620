@@ -7,11 +7,6 @@ import org.hibernate.engine.jdbc.env.spi.JdbcEnvironment;
 
 import java.util.Locale;
 
-/**
- * Names database objects in snake_case, with plural table names.
- *
- * @author Student Full Name
- */
 public class SnakeCaseWithPluralizedTablePhysicalNamingStrategy implements PhysicalNamingStrategy {
 
     @Override
